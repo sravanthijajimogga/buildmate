@@ -1,0 +1,1 @@
+{ "name": "buildmate", "version": "0.1.0", "description": "Voice-first project guide for beginner students (Telugu + English)", "main": "server.js", "scripts": { "start": "node server.js" }, "engines": { "node": ">=18" }, "license": "MIT" }

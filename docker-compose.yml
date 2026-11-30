@@ -1,0 +1,9 @@
+services:
+  buildmate:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      # Optional. App works without it (offline guide engine).
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
